@@ -1,388 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up | Student Money Tracker</title>
+    <link rel="stylesheet" href="auth.css">
+</head>
 
-/* =================================
-   STUDENT MONEY TRACKER
-   LOGIN & SIGNUP DESIGN
-   ================================= */
+<body>
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+    <div class="login-container">
 
-body {
-    font-family: 'Segoe UI', Arial, sans-serif;
-    background: #EEF3FF;
-    color: #142B55;
-    min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 35px 20px;
-}
+        <div class="login-brand">
+            <div class="logo">₹</div>
+            <h1>Student Money Tracker</h1>
+            <p>Start managing your money smarter.</p>
+        </div>
 
-/* MAIN LAYOUT */
+        <div class="login-card">
 
-.login-container {
-    width: 100%;
-    max-width: 1050px;
-    display: grid;
-    grid-template-columns: 0.85fr 1.15fr;
-    background: white;
-    border-radius: 22px;
-    overflow: hidden;
-    box-shadow: 0 15px 45px rgba(20, 55, 115, 0.14);
-}
+            <h2>Create Account</h2>
+            <p class="subtitle">Join us and track your expenses</p>
 
-/* LEFT BRANDING PANEL */
+            <form id="signupForm">
 
-.login-brand {
-    position: relative;
-    overflow: hidden;
-    min-height: 620px;
-    padding: 50px 42px;
-    background: linear-gradient(145deg, #123B86, #1755B9 65%, #103579);
-    color: white;
-    text-align: left;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-}
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name"
+                        placeholder="Enter your full name" required>
+                </div>
 
-/* Decorative background circles */
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email"
+                        placeholder="Enter your email" required>
+                </div>
 
-.login-brand {
-    background-image:
-        radial-gradient(circle at 100% 0%, rgba(65, 135, 255, 0.45) 0 105px, transparent 106px),
-        radial-gradient(circle at 0% 100%, rgba(65, 135, 255, 0.25) 0 125px, transparent 126px),
-        linear-gradient(145deg, #123B86, #1755B9 65%, #103579);
-}
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password"
+                        placeholder="Create a password"
+                        minlength="8" required>
+                </div>
 
-.logo {
-    width: 65px;
-    height: 65px;
-    background: linear-gradient(145deg, #42A5FF, #1763DC);
-    color: white;
-    border-radius: 17px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-size: 36px;
-    font-weight: 700;
-    margin-bottom: 20px;
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
-    z-index: 2;
-}
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm Password</label>
+                    <input type="password" id="confirmPassword"
+                        placeholder="Confirm your password" required>
+                </div>
 
-.login-brand h1 {
-    font-size: 28px;
-    line-height: 1.25;
-    font-weight: 700;
-    color: white;
-    max-width: 270px;
-    z-index: 2;
-}
+                <button type="submit" class="login-btn">
+                    Create Account
+                </button>
 
-.login-brand h1::after {
-    content: "";
-    display: block;
-    width: 115px;
-    height: 3px;
-    background: #83C8FF;
-    border-radius: 5px;
-    margin-top: 23px;
-}
+            </form>
 
-.login-brand p {
-    color: #E4F0FF;
-    margin-top: 25px;
-    font-size: 16px;
-    line-height: 1.7;
-    max-width: 230px;
-    z-index: 2;
-}
+            <p class="signup-link">
+                Already have an account?
+                <a href="login.html">Login</a>
+            </p>
 
-/* Wallet illustration */
+        </div>
 
-.login-brand::before {
-    content: "₹";
-    position: absolute;
-    right: 105px;
-    bottom: 235px;
-    width: 65px;
-    height: 65px;
-    border-radius: 50%;
-    background: linear-gradient(145deg, #FFE6A1, #E9AC36);
-    border: 5px solid #FFD77A;
-    color: white;
-    font-size: 35px;
-    font-weight: bold;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
-    z-index: 2;
-}
+        <p class="footer-text">
+            © 2026 Student Money Tracker
+        </p>
 
-.login-brand::after {
-    content: "";
-    position: absolute;
-    right: 60px;
-    bottom: 75px;
-    width: 190px;
-    height: 125px;
-    border-radius: 22px;
-    background: linear-gradient(145deg, #55B3FF, #1670D9);
-    border: 3px solid #80C8FF;
-    box-shadow: 0 12px 22px rgba(0, 0, 0, 0.2);
-    transform: rotate(-5deg);
-    z-index: 1;
-}
-
-/* RIGHT FORM PANEL */
-
-.login-card {
-    background: white;
-    padding: 55px 65px 35px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    text-align: left;
-}
-
-.login-card h2 {
-    font-size: 34px;
-    font-weight: 700;
-    color: #102B5B;
-    text-align: center;
-}
-
-.subtitle {
-    text-align: center;
-    color: #647797;
-    margin: 12px 0 38px;
-    font-size: 16px;
-}
-
-/* FORM FIELDS */
-
-.form-group {
-    margin-bottom: 23px;
-}
-
-.form-group label {
-    display: block;
-    font-size: 14px;
-    font-weight: 650;
-    margin-bottom: 9px;
-    color: #172B52;
-}
-
-.form-group input {
-    width: 100%;
-    padding: 15px 16px;
-    border: 1px solid #D3DDF0;
-    border-radius: 11px;
-    outline: none;
-    font-size: 14px;
-    color: #172B52;
-    background: #FBFCFF;
-    transition: 0.25s ease;
-}
-
-.form-group input::placeholder {
-    color: #8999B5;
-}
-
-.form-group input:focus {
-    border-color: #2869D3;
-    background: white;
-    box-shadow: 0 0 0 4px rgba(40, 105, 211, 0.10);
-}
-
-/* FORM OPTIONS */
-
-.form-options {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 10px;
-    font-size: 13px;
-    margin: 2px 0 25px;
-}
-
-.form-options label {
-    display: flex;
-    align-items: center;
-    gap: 7px;
-    color: #647797;
-}
-
-.form-options input {
-    accent-color: #2162C5;
-}
-
-a {
-    color: #155BCC;
-    text-decoration: none;
-    font-weight: 600;
-}
-
-a:hover {
-    text-decoration: underline;
-}
-
-/* BUTTON */
-
-.login-btn {
-    width: 100%;
-    padding: 15px;
-    background: linear-gradient(100deg, #1759C2, #236DDB);
-    color: white;
-    border: none;
-    border-radius: 11px;
-    font-size: 16px;
-    font-weight: 650;
-    cursor: pointer;
-    transition: 0.25s ease;
-}
-
-.login-btn:hover {
-    background: #12469D;
-    transform: translateY(-1px);
-    box-shadow: 0 6px 15px rgba(23, 89, 194, 0.2);
-}
-
-/* SIGNUP / LOGIN LINK */
-
-.signup-link {
-    text-align: center;
-    margin-top: 27px;
-    font-size: 14px;
-    color: #647797;
-}
-
-.footer-text {
-    grid-column: 2;
-    text-align: center;
-    padding: 0 15px 25px;
-    color: #8493AD;
-    font-size: 12px;
-    background: white;
-}
-
-/* SIGNUP PAGE SPACING */
-
-#signupForm .form-group {
-    margin-bottom: 17px;
-}
-
-#signupForm .login-btn {
-    margin-top: 3px;
-}
-
-/* TABLET */
-
-@media (max-width: 800px) {
-    .login-container {
-        max-width: 650px;
-        grid-template-columns: 1fr;
-    }
-
-    .login-brand {
-        min-height: 330px;
-        padding: 35px;
-    }
-
-    .login-brand::before {
-        right: 125px;
-        bottom: 75px;
-    }
-
-    .login-brand::after {
-        right: 40px;
-        bottom: 35px;
-        width: 145px;
-        height: 95px;
-    }
-
-    .login-card {
-        padding: 40px 50px;
-    }
-
-    .footer-text {
-        grid-column: 1;
-        padding-bottom: 25px;
-    }
-}
-
-/* MOBILE */
-
-@media (max-width: 480px) {
-    body {
-        padding: 15px;
-        align-items: flex-start;
-    }
-
-    .login-container {
-        border-radius: 16px;
-    }
-
-    .login-brand {
-        min-height: 275px;
-        padding: 27px;
-    }
-
-    .logo {
-        width: 52px;
-        height: 52px;
-        font-size: 29px;
-    }
-
-    .login-brand h1 {
-        font-size: 23px;
-    }
-
-    .login-brand p {
-        font-size: 14px;
-        margin-top: 17px;
-    }
-
-    .login-brand::before {
-        width: 48px;
-        height: 48px;
-        font-size: 26px;
-        right: 85px;
-        bottom: 50px;
-    }
-
-    .login-brand::after {
-        width: 105px;
-        height: 75px;
-        right: 25px;
-        bottom: 25px;
-    }
-
-    .login-card {
-        padding: 35px 24px;
-    }
-
-    .login-card h2 {
-        font-size: 27px;
-    }
-
-    .subtitle {
-        font-size: 14px;
-        margin-bottom: 28px;
-    }
-
-    .form-group input {
-        padding: 13px;
-    }
-
-    .footer-text {
-        font-size: 11px;
-    }
-}
-
+    </div>
+<script src="auth.js"></script>
+</body>
+</html>
