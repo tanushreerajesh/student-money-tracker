@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -11,46 +12,119 @@
 
     <div class="login-container">
 
+        <!-- LEFT BRANDING PANEL -->
         <div class="login-brand">
-            <div class="logo">₹</div>
-            <h1>Student Money Tracker</h1>
-            <p>Start managing your money smarter.</p>
+
+            <div class="brand-heading">
+                <div class="logo">₹</div>
+                <h1>Student Money Tracker</h1>
+            </div>
+
+            <p class="brand-tagline">
+                Start managing your money.
+                Build better financial habits.
+            </p>
+
+            <div class="finance-art">
+                <svg viewBox="0 0 420 310" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="90" cy="95" r="35" fill="#FFD36A"/>
+                    <text x="90" y="108" text-anchor="middle"
+                        font-size="38" font-weight="bold" fill="white">₹</text>
+
+                    <rect x="175" y="145" width="45" height="105"
+                        rx="9" fill="#76C5FF"/>
+                    <rect x="235" y="105" width="45" height="145"
+                        rx="9" fill="#54AEF5"/>
+                    <rect x="295" y="65" width="45" height="185"
+                        rx="9" fill="#8BD5FF"/>
+
+                    <path d="M175 135 L235 95 L275 110 L340 35"
+                        fill="none" stroke="#B9E8FF"
+                        stroke-width="7" stroke-linecap="round"
+                        stroke-linejoin="round"/>
+
+                    <path d="M315 38 L340 35 L337 60"
+                        fill="none" stroke="#B9E8FF"
+                        stroke-width="7" stroke-linecap="round"/>
+
+                    <rect x="75" y="205" width="230" height="85"
+                        rx="22" fill="#45A9F0"
+                        stroke="#A7E1FF" stroke-width="4"
+                        transform="rotate(-5 190 245)"/>
+
+                    <circle cx="265" cy="250" r="13" fill="#FFD36A"/>
+                    <path d="M105 235 L175 235"
+                        stroke="#B9E8FF" stroke-width="5"
+                        stroke-linecap="round"/>
+
+                    <circle cx="355" cy="215" r="23" fill="#FFD36A"/>
+                    <text x="355" y="224" text-anchor="middle"
+                        font-size="25" font-weight="bold" fill="white">₹</text>
+
+                    <path d="M65 175 L72 190 L88 197 L72 204 L65 220 L58 204 L42 197 L58 190 Z"
+                        fill="#B9E8FF"/>
+                </svg>
+            </div>
+
+            <div class="brand-bottom">
+                SMART SPENDING <span class="brand-dot">•</span>
+                BETTER SAVINGS
+            </div>
+
         </div>
 
+        <!-- RIGHT SIGNUP FORM -->
         <div class="login-card">
 
-            <h2>Create Account</h2>
-            <p class="subtitle">Join us and track your expenses</p>
+            <div class="form-heading">
+                <span class="welcome-label">GET STARTED</span>
+                <h2>Create Account</h2>
+                <p class="subtitle">
+                    Join us and take control of your money
+                </p>
+            </div>
 
             <form id="signupForm">
 
                 <div class="form-group">
                     <label for="name">Full Name</label>
-                    <input type="text" id="name"
-                        placeholder="Enter your full name" required>
+                    <div class="input-wrapper">
+                        <span class="input-icon">♙</span>
+                        <input type="text" id="name"
+                            placeholder="Enter your full name" required>
+                    </div>
                 </div>
 
                 <div class="form-group">
                     <label for="email">Email Address</label>
-                    <input type="email" id="email"
-                        placeholder="Enter your email" required>
+                    <div class="input-wrapper">
+                        <span class="input-icon">✉</span>
+                        <input type="email" id="email"
+                            placeholder="Enter your email" required>
+                    </div>
                 </div>
 
                 <div class="form-group">
                     <label for="password">Password</label>
-                    <input type="password" id="password"
-                        placeholder="Create a password"
-                        minlength="8" required>
+                    <div class="input-wrapper">
+                        <span class="input-icon">♙</span>
+                        <input type="password" id="password"
+                            placeholder="Create a password"
+                            minlength="8" required>
+                    </div>
                 </div>
 
                 <div class="form-group">
                     <label for="confirmPassword">Confirm Password</label>
-                    <input type="password" id="confirmPassword"
-                        placeholder="Confirm your password" required>
+                    <div class="input-wrapper">
+                        <span class="input-icon">✓</span>
+                        <input type="password" id="confirmPassword"
+                            placeholder="Confirm your password" required>
+                    </div>
                 </div>
 
                 <button type="submit" class="login-btn">
-                    Create Account
+                    Create Account <span>→</span>
                 </button>
 
             </form>
@@ -67,6 +141,8 @@
         </p>
 
     </div>
-<script src="auth.js"></script>
+
+    <script src="auth.js"></script>
+
 </body>
 </html>
