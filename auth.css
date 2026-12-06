@@ -453,3 +453,286 @@ a:hover {
         padding-bottom: 20px;
     }
 }
+
+
+/* =================================
+   NEW LOGIN PAGE DESIGN FIXES
+================================= */
+
+/* Branding heading */
+
+.brand-heading {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    position: relative;
+    z-index: 3;
+}
+
+.brand-heading .logo {
+    flex-shrink: 0;
+    margin: 0;
+}
+
+.brand-heading h1 {
+    font-size: 25px;
+    max-width: 220px;
+}
+
+.brand-heading h1::after {
+    width: 85px;
+    margin-top: 15px;
+}
+
+/* Remove old CSS wallet decorations */
+
+.login-brand p::before,
+.login-brand p::after {
+    content: none !important;
+}
+
+/* Tagline */
+
+.login-brand .brand-tagline {
+    margin-top: 30px;
+    font-size: 17px;
+    line-height: 1.7;
+    max-width: 270px;
+    position: relative;
+    z-index: 2;
+}
+
+/* Actual SVG illustration */
+
+.finance-art {
+    position: absolute;
+    left: 25px;
+    right: 25px;
+    bottom: 65px;
+    height: 320px;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.finance-art svg {
+    display: block;
+    width: 100%;
+    max-width: 420px;
+    height: 100%;
+    overflow: visible;
+}
+
+/* Branding footer */
+
+.brand-bottom {
+    position: absolute;
+    bottom: 25px;
+    left: 35px;
+    right: 25px;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 10px;
+    letter-spacing: 1px;
+    font-weight: 700;
+    color: #c8e5ff;
+    z-index: 2;
+}
+
+.brand-dot {
+    color: #75c7ff;
+    font-size: 18px;
+}
+
+/* Form heading */
+
+.form-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.form-heading .welcome-label {
+    display: block;
+    color: #3478d7;
+    font-size: 11px;
+    font-weight: 750;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.form-heading h2 {
+    font-size: 34px;
+    margin-bottom: 9px;
+}
+
+.form-heading .subtitle {
+    margin: 0;
+}
+
+/* Input icon positioning */
+
+.input-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.input-wrapper .input-icon {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #2467d0;
+    font-size: 19px;
+    z-index: 2;
+    line-height: 1;
+    pointer-events: none;
+}
+
+.input-wrapper input {
+    padding-left: 48px;
+    height: 54px;
+    border-radius: 12px;
+    background: #f7f9ff;
+}
+
+/* Form spacing */
+
+.login-card {
+    padding: 55px 65px 40px;
+}
+
+.login-card .form-group {
+    margin-bottom: 24px;
+}
+
+.login-card .form-options {
+    margin-top: 5px;
+}
+
+/* Login button */
+
+.login-card .login-btn {
+    min-height: 54px;
+    border-radius: 30px;
+    font-size: 16px;
+}
+
+.login-card .login-btn span {
+    margin-left: 8px;
+    font-size: 20px;
+}
+
+/* Signup link */
+
+.login-card .signup-link {
+    margin-top: 28px;
+}
+
+/* Tablet */
+
+@media (max-width: 800px) {
+
+    .login-brand {
+        min-height: 330px;
+        padding: 30px;
+    }
+
+    .brand-heading h1 {
+        font-size: 23px;
+    }
+
+    .finance-art {
+        left: auto;
+        right: 15px;
+        bottom: 15px;
+        width: 230px;
+        height: 190px;
+    }
+
+    .brand-bottom {
+        left: 30px;
+        bottom: 20px;
+        right: auto;
+    }
+
+    .login-card {
+        padding: 40px 35px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+
+    .login-brand {
+        min-height: 275px;
+        padding: 25px;
+    }
+
+    .brand-heading {
+        gap: 13px;
+    }
+
+    .brand-heading .logo {
+        width: 48px;
+        height: 48px;
+        font-size: 26px;
+    }
+
+    .brand-heading h1 {
+        font-size: 20px;
+        max-width: 190px;
+    }
+
+    .brand-heading h1::after {
+        width: 65px;
+        margin-top: 10px;
+    }
+
+    .login-brand .brand-tagline {
+        font-size: 13px;
+        margin-top: 17px;
+        max-width: 180px;
+    }
+
+    .finance-art {
+        width: 145px;
+        height: 145px;
+        right: 8px;
+        bottom: 28px;
+    }
+
+    .brand-bottom {
+        font-size: 8px;
+        left: 20px;
+        bottom: 12px;
+        gap: 5px;
+    }
+
+    .login-card {
+        padding: 32px 23px;
+    }
+
+    .form-heading {
+        margin-bottom: 27px;
+    }
+
+    .form-heading h2 {
+        font-size: 27px;
+    }
+
+    .form-heading .subtitle {
+        font-size: 13px;
+    }
+
+    .input-wrapper input {
+        height: 49px;
+    }
+
+    .login-card .login-btn {
+        min-height: 49px;
+    }
+}
+
