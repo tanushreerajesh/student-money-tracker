@@ -1,5 +1,7 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,66 +13,238 @@
 
     <div class="login-container">
 
+        <!-- LEFT BRANDING PANEL -->
         <div class="login-brand">
-            <div class="logo">₹</div>
-            <h1>Student Money Tracker</h1>
-            <p>Track your money. Build better habits.</p>
+
+            <div class="brand-heading">
+                <div class="logo">₹</div>
+
+                <h1>Student Money Tracker</h1>
+            </div>
+
+            <p class="brand-tagline">
+                Track your money.<br>
+                Build better habits.
+            </p>
+
+            <!-- FINANCE ILLUSTRATION -->
+            <div class="finance-art">
+
+                <svg viewBox="0 0 420 390"
+                     xmlns="http://www.w3.org/2000/svg"
+                     role="img"
+                     aria-label="Illustration of a blue wallet, rupee coins and savings growth">
+
+                    <defs>
+                        <linearGradient id="walletBlue" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#68c6ff"/>
+                            <stop offset="100%" stop-color="#1765d5"/>
+                        </linearGradient>
+
+                        <linearGradient id="coinGold" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#fff0a6"/>
+                            <stop offset="100%" stop-color="#f5ad25"/>
+                        </linearGradient>
+
+                        <linearGradient id="cardBlue" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#9bdcff"/>
+                            <stop offset="100%" stop-color="#3186e9"/>
+                        </linearGradient>
+                    </defs>
+
+                    <!-- Decorative background -->
+                    <circle cx="210" cy="205" r="145"
+                            fill="#ffffff" opacity="0.06"/>
+
+                    <path d="M30 345 Q180 275 390 345 L390 390 L30 390Z"
+                          fill="#48a6ff" opacity="0.18"/>
+
+                    <!-- Growth chart -->
+                    <g opacity="0.95">
+                        <rect x="270" y="190" width="27" height="65"
+                              rx="5" fill="#56aaff"/>
+                        <rect x="307" y="155" width="27" height="100"
+                              rx="5" fill="#70baff"/>
+                        <rect x="344" y="115" width="27" height="140"
+                              rx="5" fill="#9bdcff"/>
+
+                        <path d="M270 175 L305 140 L330 150 L375 90"
+                              stroke="#b7e5ff"
+                              stroke-width="7"
+                              fill="none"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"/>
+
+                        <path d="M358 94 L377 87 L373 108"
+                              stroke="#b7e5ff"
+                              stroke-width="6"
+                              fill="none"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"/>
+                    </g>
+
+                    <!-- Back cards -->
+                    <rect x="75" y="190" width="210" height="145"
+                          rx="24" fill="#124ca8"
+                          stroke="#82ceff" stroke-width="3"
+                          transform="rotate(-13 180 260)"/>
+
+                    <rect x="95" y="210" width="210" height="145"
+                          rx="24" fill="url(#cardBlue)"
+                          stroke="#a9e2ff" stroke-width="3"
+                          transform="rotate(-7 200 280)"/>
+
+                    <!-- Main wallet -->
+                    <g transform="rotate(-5 200 290)">
+                        <rect x="65" y="225" width="250" height="150"
+                              rx="25" fill="url(#walletBlue)"
+                              stroke="#a8ddff" stroke-width="4"/>
+
+                        <rect x="220" y="270" width="100" height="65"
+                              rx="18" fill="#1554b2"
+                              stroke="#8fd2ff" stroke-width="3"/>
+
+                        <circle cx="260" cy="302" r="13"
+                                fill="url(#coinGold)"
+                                stroke="#ffdc73" stroke-width="3"/>
+
+                        <path d="M90 245 H180"
+                              stroke="#d3efff" stroke-width="4"
+                              stroke-linecap="round" opacity="0.6"/>
+                    </g>
+
+                    <!-- Gold coins -->
+                    <g transform="rotate(-20 75 160)">
+                        <circle cx="75" cy="160" r="38"
+                                fill="url(#coinGold)"
+                                stroke="#ffdb73" stroke-width="5"/>
+                        <circle cx="75" cy="160" r="29"
+                                fill="none" stroke="#fff0b3"
+                                stroke-width="2"/>
+                        <text x="75" y="173" text-anchor="middle"
+                              font-size="34" font-weight="bold"
+                              fill="#ffffff">₹</text>
+                    </g>
+
+                    <g transform="rotate(15 345 340)">
+                        <circle cx="345" cy="340" r="28"
+                                fill="url(#coinGold)"
+                                stroke="#ffdc79" stroke-width="4"/>
+                        <text x="345" y="350" text-anchor="middle"
+                              font-size="25" font-weight="bold"
+                              fill="#ffffff">₹</text>
+                    </g>
+
+                    <!-- Decorative sparkles -->
+                    <path d="M45 250 L51 265 L66 271 L51 277 L45 292 L39 277 L24 271 L39 265Z"
+                          fill="#b6e5ff"/>
+
+                    <path d="M345 45 L351 60 L366 66 L351 72 L345 87 L339 72 L324 66 L339 60Z"
+                          fill="#b6e5ff"/>
+
+                    <path d="M365 285 L370 297 L382 302 L370 307 L365 319 L360 307 L348 302 L360 297Z"
+                          fill="#b6e5ff"/>
+
+                </svg>
+
+            </div>
+
+            <div class="brand-bottom">
+                <span>SMART SPENDING</span>
+                <span class="brand-dot">•</span>
+                <span>BETTER SAVINGS</span>
+            </div>
+
         </div>
 
+
+        <!-- RIGHT LOGIN FORM -->
         <div class="login-card">
 
-            <h2>Welcome Back!</h2>
-            <p class="subtitle">Login to manage your expenses</p>
+            <div class="form-heading">
+                <span class="welcome-label">WELCOME BACK</span>
+
+                <h2>Welcome Back!</h2>
+
+                <p class="subtitle">
+                    Login to manage your expenses
+                </p>
+            </div>
+
 
             <form id="loginForm">
 
                 <div class="form-group">
                     <label for="email">Email Address</label>
-                    <input
-                        type="email"
-                        id="email"
-                        placeholder="Enter your email"
-                        required
-                    >
+
+                    <div class="input-wrapper">
+                        <span class="input-icon">✉</span>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Enter your email"
+                            autocomplete="email"
+                            required
+                        >
+                    </div>
                 </div>
+
 
                 <div class="form-group">
                     <label for="password">Password</label>
-                    <input
-                        type="password"
-                        id="password"
-                        placeholder="Enter your password"
-                        required
-                    >
+
+                    <div class="input-wrapper">
+                        <span class="input-icon">⌑</span>
+
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Enter your password"
+                            autocomplete="current-password"
+                            required
+                        >
+                    </div>
                 </div>
 
+
                 <div class="form-options">
+
                     <label>
                         <input type="checkbox" id="remember">
                         Remember me
                     </label>
 
-                    <a href="#">Forgot Password?</a>
+                    <a href="#" class="forgot-link">
+                        Forgot Password?
+                    </a>
+
                 </div>
 
+
                 <button type="submit" class="login-btn">
-                    Login
+                    Login <span>→</span>
                 </button>
 
             </form>
 
-            <p class="signup-link">
+
+            <div class="signup-link">
                 Don't have an account?
                 <a href="signup.html">Sign Up</a>
-            </p>
+            </div>
 
         </div>
 
+
+        <!-- FOOTER -->
         <p class="footer-text">
             © 2026 Student Money Tracker
         </p>
 
     </div>
-<script src="auth.js"></script>
+
+    <script src="auth.js"></script>
+
 </body>
 </html>
